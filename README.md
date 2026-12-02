@@ -34,7 +34,7 @@ But wait. Air got cleaner in the control cities too (newer cars, electric buses,
 
 For each phase I compared the 12 months before launch with the 12 months after, in the zone that got the
 ULEZ, and then took away whatever happened in the control cities over the same months
-(a *difference-in-differences*, if you want to sound smart).
+(a *difference-in-differences*).
 
 | Phase | Launched | NO₂ in the zone | NO₂ in control cities | ULEZ effect |
 |---|---|---|---|---|
