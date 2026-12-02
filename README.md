@@ -57,9 +57,6 @@ What I take from it:
 
 ## How I did it
 
-Same playbook as my uni project on **COVID booster campaigns vs health outcomes in England**
-(24COP511 Big Data Analytics & Visualisation), now applied to a new question:
-
 1. **Pin the intervention date** onto the outcome time series (booster rollout → ULEZ launch)
 2. **Smooth it** with rolling averages (30-day and 12-month) so weekly noise doesn't fool me
 3. **Before vs after** comparison around each date
