@@ -1,0 +1,4 @@
+phase,phase_name,start_date,zone,description
+1,Central ULEZ,2019-04-08,Central,Replaced the T-Charge inside the Congestion Charge zone
+2,Inner ULEZ,2021-10-25,Inner,Expanded out to the North and South Circular roads
+3,London-wide ULEZ,2023-08-29,Outer,Expanded to all London boroughs

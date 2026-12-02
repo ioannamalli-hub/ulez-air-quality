@@ -1,0 +1,20 @@
+data/raw/
+# raw readings, one CSV per sensor (~195 MB): rebuilt by src/fetch_data.py
+data/raw_tables/
+# original downloads in their native formats (~245 MB)
+data/raw_original/
+__pycache__/
+*.pyc
+.DS_Store
+*.twbx.bak
+
+# my private interview notes, not for GitHub
+notes/
+
+# old practice output (clean.py now writes to data/clean/)
+data/practice/
+# files set aside for deletion
+_to_delete/
+# Tableau recovery/autosave files and my workbook backups
+*.twbr
+_backup/

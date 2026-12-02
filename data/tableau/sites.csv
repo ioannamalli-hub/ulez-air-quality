@@ -1,0 +1,25 @@
+site_code,site_name,source,defra_code,zone,site_type,city,latitude,longitude,pollutants
+MY1,Westminster - Marylebone Road,LAQN,MY1,Central,Kerbside,London,51.52254,-0.15459,NO2;PM25
+BL0,Camden - Bloomsbury,LAQN,CLL2,Central,Urban Background,London,51.522287,-0.125848,NO2;PM25
+WM0,Westminster - Horseferry Road,LAQN,HORS,Central,Urban Background,London,51.494681,-0.131938,NO2;PM25
+CD1,Camden - Swiss Cottage,LAQN,CA1,Inner,Kerbside,London,51.544219,-0.175284,NO2;PM25
+LB4,Lambeth - Brixton Road,LAQN,,Inner,Kerbside,London,51.464114,-0.114581,NO2
+TH2,Tower Hamlets - Mile End Road,LAQN,TH2,Inner,Roadside,London,51.522546,-0.042082,NO2
+SK5,Southwark - A2 Old Kent Road,LAQN,SK5,Inner,Roadside,London,51.480499,-0.059553,NO2
+KC1,Kensington and Chelsea - North Ken,LAQN,KC1,Inner,Urban Background,London,51.521047,-0.213492,NO2;PM25
+TH4,Tower Hamlets - Blackwall,LAQN,,Inner,Roadside,London,51.515046,-0.008418,NO2;PM25
+WA7,Wandsworth - Putney High Street,LAQN,,Inner,Kerbside,London,51.463429,-0.215871,NO2
+TH5,Tower Hamlets - Victoria Park,LAQN,,Inner,Urban Background,London,51.539933,-0.033174,NO2
+LH0,Hillingdon - Harlington,LAQN,HRL,Outer,Urban Background,London,51.48878,-0.441627,NO2;PM25
+HI0,Hillingdon - Keats Way,LAQN,HIL,Outer,Suburban,London,51.496309,-0.460826,NO2
+GR4,Greenwich - Eltham,LAQN,LON6,Outer,Suburban,London,51.45258,0.070766,NO2;PM25
+GN3,Greenwich - Plumstead High Street,LAQN,,Outer,Roadside,London,51.486957,0.095111,NO2;PM25
+EN1,Enfield - Bush Hill Park,LAQN,,Outer,Suburban,London,51.645037,-0.06618,NO2
+HV3,Havering - Romford,LAQN,,Outer,Roadside,London,51.572976,0.179079,NO2
+CR7,Croydon - Purley Way A23,LAQN,,Outer,Roadside,London,51.362231,-0.117605,NO2
+BG1,Barking and Dagenham - Rush Green,LAQN,,Outer,Suburban,London,51.563752,0.177891,NO2
+LEED,Leeds Centre,DEFRA,LEED,Control,Urban Background,Leeds,53.80378,-1.546472,NO2;PM25
+LED6,Leeds Headingley Kerbside,DEFRA,LED6,Control,Kerbside,Leeds,53.819972,-1.576361,NO2;PM25
+MAN3,Manchester Piccadilly,DEFRA,MAN3,Control,Urban Background,Manchester,53.48152,-2.237881,NO2;PM25
+LECU,Leicester University,DEFRA,LECU,Control,Urban Background,Leicester,52.619904,-1.127182,NO2;PM25
+LEIR,Leicester A594 Roadside,DEFRA,LEIR,Control,Roadside,Leicester,52.638742,-1.124267,NO2

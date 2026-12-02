@@ -1,0 +1,25 @@
+phase,phase_name,launch_date,zone,pollutant,is_target_zone,before_window,after_window,months_used,before_ugm3,after_ugm3,pct_change,control_pct_change,extra_change_vs_control_pts
+1,Central ULEZ,2019-04-08,Central,NO2,True,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,49.96,40.71,-17.82,-5.6,-12.22
+1,Central ULEZ,2019-04-08,Central,PM2.5,True,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,13.59,9.75,-23.72,-11.76,-11.95
+1,Central ULEZ,2019-04-08,Control,NO2,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,31.27,29.03,-5.6,-5.6,0.0
+1,Central ULEZ,2019-04-08,Control,PM2.5,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,11.56,9.69,-11.76,-11.76,0.0
+1,Central ULEZ,2019-04-08,Inner,NO2,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,51.07,44.36,-19.4,-5.6,-13.8
+1,Central ULEZ,2019-04-08,Inner,PM2.5,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,11.16,8.45,-21.35,-11.76,-9.59
+1,Central ULEZ,2019-04-08,Outer,NO2,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,31.16,27.2,-12.1,-5.6,-6.5
+1,Central ULEZ,2019-04-08,Outer,PM2.5,False,Apr 2018 - Mar 2019,May 2019 - Apr 2020,12 before / 10 after,11.32,9.03,-16.04,-11.76,-4.28
+2,Inner ULEZ,2021-10-25,Central,NO2,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,28.99,32.65,-10.18,-5.06,-5.11
+2,Inner ULEZ,2021-10-25,Central,PM2.5,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 10 after,9.52,9.01,-22.5,-3.27,-19.23
+2,Inner ULEZ,2021-10-25,Control,NO2,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,23.31,24.43,-5.06,-5.06,0.0
+2,Inner ULEZ,2021-10-25,Control,PM2.5,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,7.76,8.56,-3.27,-3.27,0.0
+2,Inner ULEZ,2021-10-25,Inner,NO2,True,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,38.08,34.99,-10.93,-5.06,-5.87
+2,Inner ULEZ,2021-10-25,Inner,PM2.5,True,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,8.36,9.8,3.04,-3.27,6.31
+2,Inner ULEZ,2021-10-25,Outer,NO2,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,20.23,22.68,-1.36,-5.06,3.71
+2,Inner ULEZ,2021-10-25,Outer,PM2.5,False,Oct 2020 - Sep 2021,Nov 2021 - Oct 2022,8 before / 12 after,7.58,7.62,-7.21,-3.27,-3.94
+3,London-wide ULEZ,2023-08-29,Central,NO2,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,29.99,26.47,-7.67,-5.94,-1.73
+3,London-wide ULEZ,2023-08-29,Central,PM2.5,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,9.59,8.74,-7.23,-9.94,2.71
+3,London-wide ULEZ,2023-08-29,Control,NO2,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,23.51,22.15,-5.94,-5.94,0.0
+3,London-wide ULEZ,2023-08-29,Control,PM2.5,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,8.4,7.64,-9.94,-9.94,0.0
+3,London-wide ULEZ,2023-08-29,Inner,NO2,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,33.09,27.97,-14.35,-5.94,-8.41
+3,London-wide ULEZ,2023-08-29,Inner,PM2.5,False,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,9.34,8.64,-7.36,-9.94,2.58
+3,London-wide ULEZ,2023-08-29,Outer,NO2,True,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,21.18,20.08,-8.64,-5.94,-2.7
+3,London-wide ULEZ,2023-08-29,Outer,PM2.5,True,Aug 2022 - Jul 2023,Sep 2023 - Aug 2024,12 before / 12 after,7.39,7.21,3.22,-9.94,13.16
